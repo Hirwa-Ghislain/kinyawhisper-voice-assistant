@@ -12,6 +12,8 @@ import os
 import pyttsx3
 from difflib import get_close_matches
 
+import utils.transport
+import utils.session
 model_dir = "kinya-whisper-model"
 audio_dir = "audio"
 output_file = "transcriptions.txt"
